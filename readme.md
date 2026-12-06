@@ -19,11 +19,11 @@ I'm Tanish, a freelance full-stack developer and CSE (AI & ML) student at VIT, g
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-FCEE0A?style=for-the-badge&logo=firefoxbrowser&logoColor=080B12)](https://tanishg.dev)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-00F0FF?style=for-the-badge&logoColor=080B12)](https://linkedin.com/in/tanishg07)
-[![GitHub](https://img.shields.io/badge/GITHUB-171329?style=for-the-badge&logo=github&logoColor=FCEE0A)](https://github.com/tanishkrit)
-[![X](https://img.shields.io/badge/X-171329?style=for-the-badge&logo=x&logoColor=00F0FF)](https://x.com/Tanish_krit)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-FF2A6D?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/krittanish)
-[![Email](https://img.shields.io/badge/EMAIL-FCEE0A?style=for-the-badge&logo=gmail&logoColor=080B12)](mailto:tanishg007@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-161B22?style=for-the-badge&logo=linkedin&logoColor=00F0FF)](https://linkedin.com/in/tanishg07)
+[![GitHub](https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=00F0FF)](https://github.com/tanishkrit)
+[![X](https://img.shields.io/badge/X-161B22?style=for-the-badge&logo=x&logoColor=00F0FF)](https://x.com/Tanish_krit)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-161B22?style=for-the-badge&logo=instagram&logoColor=00F0FF)](https://instagram.com/krittanish)
+[![Email](https://img.shields.io/badge/EMAIL-161B22?style=for-the-badge&logo=gmail&logoColor=00F0FF)](mailto:tanishg007@gmail.com)
 
 <img width="100%" height="5" src="https://capsule-render.vercel.app/api?type=rect&color=0:FCEE0A,50:00F0FF,100:FF2A6D&height=5" alt="" />
 
